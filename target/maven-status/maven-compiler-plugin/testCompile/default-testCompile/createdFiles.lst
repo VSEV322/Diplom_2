@@ -1,0 +1,5 @@
+OrdersPostTests.class
+UserAuthRegisterPostTests.class
+UserAuthUserPatchTests.class
+OrdersGetTests.class
+UserAuthLoginPostTests.class
